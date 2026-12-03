@@ -3978,5 +3978,13 @@
     "frost-breath": {
       "accuracy": 100
     }
+  },
+  "moveTextOverrides": {
+    "rock-slide": {
+      "descriptionEs": "Tiene un 20 % de probabilidad de hacer retroceder al objetivo.",
+      "effectEs": "Inflige daño y tiene un 20 % de probabilidad de hacer retroceder al objetivo.",
+      "descriptionEn": "Has a 20% chance to make the target flinch.",
+      "effectEn": "Deals damage and has a 20% chance to make the target flinch."
+    }
   }
 }

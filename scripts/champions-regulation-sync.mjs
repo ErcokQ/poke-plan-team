@@ -79,6 +79,11 @@ export async function syncChampionsRegulation() {
     }
     for (const move of catalog.moves) {
       Object.assign(move, regulation.moveOverrides[move.id] ?? {})
+      const textOverride = current.moveTextOverrides[move.id]
+      if (textOverride) {
+        move.description = textOverride[`description${locale === 'es' ? 'Es' : 'En'}`]
+        move.effect = textOverride[`effect${locale === 'es' ? 'Es' : 'En'}`]
+      }
       move.tags = [...new Set([...move.tags, ...(regulation.moveFlags[move.id] ?? [])])]
     }
     for (const item of catalog.items) item.championsAvailable = itemIds.has(item.id)

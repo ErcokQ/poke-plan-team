@@ -157734,8 +157734,8 @@
         "damage",
         "none"
       ],
-      "description": "Has a chance to make the target flinch.",
-      "effect": "Inflige dano normal. Has a chance to make the target flinch."
+      "description": "Tiene un 20 % de probabilidad de hacer retroceder al objetivo.",
+      "effect": "Inflige daño y tiene un 20 % de probabilidad de hacer retroceder al objetivo."
     },
     {
       "id": "work-up",

@@ -67,6 +67,7 @@ describe('Champions regulation M-D snapshots', () => {
       expect(moves.get('double-shock')?.accuracy).toBeNull()
       expect(moves.get('screech')?.accuracy).toBe(100)
       expect(moves.get('rock-slide')?.accuracy).toBe(95)
+      expect(moves.get('rock-slide')?.description).toContain('20')
       expect(moves.get('steel-wing')?.accuracy).toBe(100)
       expect(moves.get('metal-sound')?.accuracy).toBe(100)
       expect(moves.get('frost-breath')?.accuracy).toBe(100)
