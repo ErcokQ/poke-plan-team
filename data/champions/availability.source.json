@@ -6,8 +6,8 @@
   },
   "metadata": {
     "maintainers": [],
-    "lastReviewedAt": "2026-09-09",
-    "notes": "Disponibilidad acumulada de Champions hasta el reglamento M-C (2026-09-09 a 2026-12-02)."
+    "lastReviewedAt": "2026-12-02",
+    "notes": "Disponibilidad acumulada de Champions hasta el reglamento M-D (2026-12-02 a 2027-03-03)."
   },
   "entries": [
     {
@@ -3319,6 +3319,326 @@
       "sourceLabel": "Pokemon Champions Regulation M-C",
       "sourceUrl": "https://champions-news.pokemon-home.com/en/page/816.html",
       "notes": "Disponible desde el 9 de septiembre de 2026. Las variantes cosmeticas comparten elegibilidad."
+    },
+    {
+      "pokemonId": "grumpig",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "flygon",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "zangoose",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "seviper",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "kecleon",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "regirock",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "regice",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "registeel",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "latias",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "latios",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "porygon-z",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "heatran",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "regigigas",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "cryogonal",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "cobalion",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "terrakion",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "virizion",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "greninja",
+      "formId": "greninja-battle-bond",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "regieleki",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "regidrago",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "grafaiai",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "flamigo",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "dondozo",
+      "formId": null,
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "tatsugiri",
+      "formId": "tatsugiri-curly",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "tatsugiri",
+      "formId": "tatsugiri-droopy",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "tatsugiri",
+      "formId": "tatsugiri-stretchy",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "latias",
+      "formId": "latias-mega",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "latios",
+      "formId": "latios-mega",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "heatran",
+      "formId": "heatran-mega",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "tatsugiri",
+      "formId": "tatsugiri-curly-mega",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "tatsugiri",
+      "formId": "tatsugiri-droopy-mega",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
+    },
+    {
+      "pokemonId": "tatsugiri",
+      "formId": "tatsugiri-stretchy-mega",
+      "availability": "available",
+      "introducedIn": "regulation-m-d",
+      "sourceType": "official",
+      "sourceLabel": "Pokemon Champions Regulation M-D",
+      "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "notes": "Disponible desde el 2 de diciembre de 2026."
     }
   ]
 }

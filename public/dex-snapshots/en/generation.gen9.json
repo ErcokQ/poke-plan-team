@@ -2758,7 +2758,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -2836,7 +2836,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -2914,7 +2914,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -3580,7 +3580,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Ground"
@@ -5885,7 +5886,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Flying"
@@ -6179,7 +6181,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6245,7 +6248,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6337,7 +6341,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6429,7 +6434,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6489,18 +6495,11 @@
       ],
       "abilities": [
         {
-          "id": "commander",
-          "name": "Commander",
-          "shortEffect": "Goes inside the mouth of an ally Dondozo if one is on the field.",
-          "effect": "When the Pokémon enters a battle, it goes inside the mouth of an ally Dondozo if one is on the field. The Pokémon then issues commands from there.",
+          "id": "special-order",
+          "name": "Special Order",
+          "shortEffect": "Raises Special Attack by one stage on entry.",
+          "effect": "When this Pokémon enters battle, its Special Attack rises by one stage.",
           "isHidden": false
-        },
-        {
-          "id": "storm-drain",
-          "name": "Storm Drain",
-          "shortEffect": "Redirects single-target Water moves to this Pokémon where possible. Absorbs Water moves, raising Special Attack one stage.",
-          "effect": "All other Pokémon's single-target Water-type moves are redirected to this Pokémon, if it is an eligible target. Other Pokémon's Water moves raise this Pokémon's Special Attack one stage, negating any other effect on it, and cannot miss it. If the move's intended target also has this ability, the move is not redirected. When multiple Pokémon with this ability are possible targets for redirection, the move is redirected to the one with the highest Speed stat, or, in the case of a tie, to a random tied Pokémon. Follow Me takes precedence over this ability.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -6521,7 +6520,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6581,18 +6581,11 @@
       ],
       "abilities": [
         {
-          "id": "commander",
-          "name": "Commander",
-          "shortEffect": "Goes inside the mouth of an ally Dondozo if one is on the field.",
-          "effect": "When the Pokémon enters a battle, it goes inside the mouth of an ally Dondozo if one is on the field. The Pokémon then issues commands from there.",
+          "id": "special-order",
+          "name": "Special Order",
+          "shortEffect": "Raises Special Attack by one stage on entry.",
+          "effect": "When this Pokémon enters battle, its Special Attack rises by one stage.",
           "isHidden": false
-        },
-        {
-          "id": "storm-drain",
-          "name": "Storm Drain",
-          "shortEffect": "Redirects single-target Water moves to this Pokémon where possible. Absorbs Water moves, raising Special Attack one stage.",
-          "effect": "All other Pokémon's single-target Water-type moves are redirected to this Pokémon, if it is an eligible target. Other Pokémon's Water moves raise this Pokémon's Special Attack one stage, negating any other effect on it, and cannot miss it. If the move's intended target also has this ability, the move is not redirected. When multiple Pokémon with this ability are possible targets for redirection, the move is redirected to the one with the highest Speed stat, or, in the case of a tie, to a random tied Pokémon. Follow Me takes precedence over this ability.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -6613,7 +6606,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6673,18 +6667,11 @@
       ],
       "abilities": [
         {
-          "id": "commander",
-          "name": "Commander",
-          "shortEffect": "Goes inside the mouth of an ally Dondozo if one is on the field.",
-          "effect": "When the Pokémon enters a battle, it goes inside the mouth of an ally Dondozo if one is on the field. The Pokémon then issues commands from there.",
+          "id": "special-order",
+          "name": "Special Order",
+          "shortEffect": "Raises Special Attack by one stage on entry.",
+          "effect": "When this Pokémon enters battle, its Special Attack rises by one stage.",
           "isHidden": false
-        },
-        {
-          "id": "storm-drain",
-          "name": "Storm Drain",
-          "shortEffect": "Redirects single-target Water moves to this Pokémon where possible. Absorbs Water moves, raising Special Attack one stage.",
-          "effect": "All other Pokémon's single-target Water-type moves are redirected to this Pokémon, if it is an eligible target. Other Pokémon's Water moves raise this Pokémon's Special Attack one stage, negating any other effect on it, and cannot miss it. If the move's intended target also has this ability, the move is not redirected. When multiple Pokémon with this ability are possible targets for redirection, the move is redirected to the one with the highest Speed stat, or, in the case of a tie, to a random tied Pokémon. Follow Me takes precedence over this ability.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -6705,7 +6692,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -10563,8 +10551,8 @@
         {
           "id": "stalwart",
           "name": "Stalwart",
-          "shortEffect": "Ignores moves and abilities that draw in moves.",
-          "effect": "Ignores the effects of opposing Pokémon’s Abilities and moves that draw in moves.",
+          "shortEffect": "Ignores redirection and targets' substitutes.",
+          "effect": "This Pokémon's moves ignore effects that draw in or redirect moves and bypass targets' substitutes.",
           "isHidden": true
         }
       ],

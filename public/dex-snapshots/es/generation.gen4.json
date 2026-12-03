@@ -7748,7 +7748,8 @@
       "generationId": 4,
       "gameAvailability": [
         "scarlet-violet",
-        "sword-shield"
+        "sword-shield",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Mineral"
@@ -9291,7 +9292,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -9319,7 +9320,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iv",
       "generationId": 4,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],
@@ -9358,18 +9361,11 @@
       ],
       "abilities": [
         {
-          "id": "flash-fire",
-          "name": "Absorbe Fuego",
-          "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "id": "water-compaction",
+          "name": "Hidrorrefuerzo",
+          "shortEffect": "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move.",
+          "effect": "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move.",
           "isHidden": false
-        },
-        {
-          "id": "flame-body",
-          "name": "Cuerpo Llama",
-          "shortEffect": "30% chance a Pokemon making contact with this Pokemon will be burned.",
-          "effect": "30% chance a Pokemon making contact with this Pokemon will be burned.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -9389,7 +9385,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iv",
       "generationId": 4,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],
@@ -9451,7 +9449,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iv",
       "generationId": 4,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],

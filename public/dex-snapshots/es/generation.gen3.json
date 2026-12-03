@@ -7090,7 +7090,8 @@
       "generation": "Generation Iii",
       "generationId": 3,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Ground"
@@ -7386,7 +7387,8 @@
       "generationId": 3,
       "gameAvailability": [
         "scarlet-violet",
-        "sword-shield"
+        "sword-shield",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Bug",
@@ -7842,7 +7844,8 @@
       "generation": "Generation Iii",
       "generationId": 3,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Ground"
@@ -7907,7 +7910,8 @@
       "generation": "Generation Iii",
       "generationId": 3,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Ground",
@@ -9281,7 +9285,9 @@
       "growthRate": "Medium Slow",
       "generation": "Generation Iii",
       "generationId": 3,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "Ground"
       ],
@@ -11816,7 +11822,8 @@
       "generation": "Generation Iii",
       "generationId": 3,
       "gameAvailability": [
-        "sword-shield"
+        "sword-shield",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "No Eggs"
@@ -11881,7 +11888,8 @@
       "generation": "Generation Iii",
       "generationId": 3,
       "gameAvailability": [
-        "sword-shield"
+        "sword-shield",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "No Eggs"
@@ -11946,7 +11954,8 @@
       "generation": "Generation Iii",
       "generationId": 3,
       "gameAvailability": [
-        "sword-shield"
+        "sword-shield",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "No Eggs"
@@ -12004,7 +12013,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iii",
       "generationId": 3,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],
@@ -12067,7 +12078,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iii",
       "generationId": 3,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],
@@ -12130,7 +12143,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iii",
       "generationId": 3,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],
@@ -12193,7 +12208,9 @@
       "growthRate": "Slow",
       "generation": "Generation Iii",
       "generationId": 3,
-      "gameAvailability": [],
+      "gameAvailability": [
+        "pokemon-champions"
+      ],
       "eggGroups": [
         "No Eggs"
       ],

@@ -9,7 +9,17 @@ const readJson = async (file) => JSON.parse(await readFile(path.join(repo, file)
 // Apply reviewed editorial data to existing snapshots without refetching the whole Dex.
 // dex-sync also calls this after a full rebuild, so the regulation survives regeneration.
 export async function syncChampionsRegulation() {
-  const regulation = await readJson('data/champions/regulation-m-c.source.json')
+  const previous = await readJson('data/champions/regulation-m-c.source.json')
+  const current = await readJson('data/champions/regulation-m-d.source.json')
+  const regulation = {
+    ...current,
+    newPokemonIds: [...previous.newPokemonIds, ...current.newPokemonIds],
+    newMegaIds: [...previous.newMegaIds, ...current.newMegaIds],
+    availableItemIds: [...previous.availableItemIds, ...current.additionalItemIds],
+    learnsets: { ...previous.learnsets, ...current.learnsets },
+    moveOverrides: { ...previous.moveOverrides, ...current.moveOverrides },
+    moveFlags: previous.moveFlags,
+  }
   const availability = await readJson('data/champions/availability.source.json')
   const forms = await readJson('data/champions/form-overrides.source.json')
   const regulationPokemonIds = new Set([...regulation.newPokemonIds, ...regulation.newMegaIds])
@@ -19,6 +29,12 @@ export async function syncChampionsRegulation() {
   for (const locale of ['es', 'en']) {
     const folder = `public/dex-snapshots/${locale}`
     const catalog = await readJson(`${folder}/catalog.json`)
+    for (const item of current.catalogItems) {
+      if (!catalog.items.some((existing) => existing.id === item.id)) {
+        const { nameEs, ...entry } = item
+        catalog.items.push({ ...entry, name: locale === 'es' ? nameEs : entry.name })
+      }
+    }
     const moveMap = new Map(catalog.moves.map((move) => [move.id, move]))
     const pokemonMap = new Map(catalog.pokemon.map((pokemon) => [pokemon.id, pokemon]))
     for (const id of regulationPokemonIds) {
@@ -35,8 +51,20 @@ export async function syncChampionsRegulation() {
       if (index < 0) catalog.abilities.push(entry)
       else catalog.abilities[index] = entry
     }
+    for (const ability of catalog.abilities) {
+      const override = current.abilityOverrides[ability.id]
+      if (!override) continue
+      for (const field of ['shortEffect', 'effect']) {
+        const value = override[`${field}${locale === 'es' ? 'Es' : 'En'}`]
+        if (value) ability[field] = value
+      }
+    }
     const abilityMap = new Map(catalog.abilities.map((ability) => [ability.id, ability]))
     for (const pokemon of catalog.pokemon) {
+      if (pokemon.id === 'meowstic-mega') {
+        pokemon.requiredItemId = 'meowsticite'
+        pokemon.suggestedItems = ['meowsticite']
+      }
       if (regulation.newMegaIds.includes(pokemon.id)) {
         pokemon.abilities = formAbilities.get(pokemon.id)
         if (!pokemon.requiredItemId || !itemIds.has(pokemon.requiredItemId)) {
@@ -60,6 +88,13 @@ export async function syncChampionsRegulation() {
       const snapshot = await readJson(`${folder}/${file}`)
       let changed = false
       for (const profile of snapshot.profiles) {
+        if (profile.abilities?.some((ability) => current.abilityOverrides[ability.id])) {
+          profile.abilities = profile.abilities.map((ability) => ({
+            ...ability,
+            ...(abilityMap.get(ability.id) ?? {}),
+          }))
+          changed = true
+        }
         if (regulationPokemonIds.has(profile.id)) {
           profile.gameAvailability = [
             ...new Set([...profile.gameAvailability, 'pokemon-champions']),
@@ -92,7 +127,7 @@ export async function syncChampionsRegulation() {
     await writeFile(`${target}.gz`, gzipSync(Buffer.from(content, 'utf8'), { level: 9 }))
   }
   console.log(
-    `Champions M-C: ${regulation.newPokemonIds.length} forms, ${regulation.newMegaIds.length} Megas; ${pending.length} snapshots updated.`,
+    `Champions M-D: ${current.newPokemonIds.length} forms, ${current.newMegaIds.length} Mega forms; ${pending.length} snapshots updated.`,
   )
 }
 

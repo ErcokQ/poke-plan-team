@@ -975,7 +975,8 @@
       "generation": "Generation Vi",
       "generationId": 6,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water1"

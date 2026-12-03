@@ -8019,7 +8019,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -8187,7 +8187,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -10575,7 +10575,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -10667,7 +10667,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -10758,7 +10758,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -10850,7 +10850,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -13028,7 +13028,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -13208,7 +13208,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -20637,7 +20637,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {

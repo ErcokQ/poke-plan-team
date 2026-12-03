@@ -14,14 +14,21 @@ const expectedMegas = {
   'lucario-mega-z': ['aura-guard', 'lucarionite-z'],
   'golisopod-mega': ['tough-claws', 'golisopite'],
   'baxcalibur-mega': ['thermal-exchange', 'baxcalibrite'],
+  'latias-mega': ['levitate', 'latiasite'],
+  'latios-mega': ['levitate', 'latiosite'],
+  'heatran-mega': ['water-compaction', 'heatranite'],
+  'tatsugiri-curly-mega': ['special-order', 'tatsugirinite'],
+  'tatsugiri-droopy-mega': ['special-order', 'tatsugirinite'],
+  'tatsugiri-stretchy-mega': ['special-order', 'tatsugirinite'],
 } as const
 
-describe('Champions regulation M-C snapshots', () => {
+describe('Champions regulation M-D snapshots', () => {
   const availability = read<DexChampionsAvailabilitySnapshot>('champions/availability.json')
-  const additions = availability.entries.filter((entry) => entry.introducedIn === 'regulation-m-c')
+  const additions = availability.entries.filter((entry) => entry.introducedIn === 'regulation-m-d')
   it('adds the full roster including alternate forms without removing previous regulations', () => {
-    expect(additions).toHaveLength(35)
-    expect(additions.filter((entry) => entry.formId)).toHaveLength(6)
+    expect(additions).toHaveLength(32)
+    expect(additions.filter((entry) => entry.formId)).toHaveLength(10)
+    expect(availability.entries.filter((entry) => entry.introducedIn === 'regulation-m-c')).toHaveLength(35)
     expect(availability.entries.some((entry) => entry.pokemonId === 'venusaur')).toBe(true)
     expect(availability.entries.some((entry) => entry.pokemonId === 'raichu' && entry.formId === 'raichu-mega-x')).toBe(true)
     expect(new Set(availability.entries.map((entry) => entry.formId || entry.pokemonId)).size).toBe(availability.entries.length)
@@ -44,7 +51,10 @@ describe('Champions regulation M-C snapshots', () => {
         expect(pokemon.get(id)?.requiredItemId).toBe(stone)
         expect(items.get(stone)?.championsAvailable).toBe(true)
       }
-      expect(items.get('choice-band')?.championsAvailable).toBe(false)
+      expect(items.get('choice-band')?.championsAvailable).toBe(true)
+      expect(items.get('meowsticite')?.championsAvailable).toBe(true)
+      expect(pokemon.get('meowstic-mega')?.requiredItemId).toBe('meowsticite')
+      expect([...items.values()].filter((item) => item.championsAvailable)).toHaveLength(178)
       expect(items.get('terrain-extender')?.championsAvailable).toBe(true)
     })
     it(`${locale}: uses current balance data and does not reintroduce forbidden moves through pre-evolutions`, () => {
@@ -55,6 +65,13 @@ describe('Champions regulation M-C snapshots', () => {
       expect(moves.get('wish')?.pp).toBe(8)
       expect(moves.get('strength-sap')?.pp).toBe(8)
       expect(moves.get('double-shock')?.accuracy).toBeNull()
+      expect(moves.get('screech')?.accuracy).toBe(100)
+      expect(moves.get('rock-slide')?.accuracy).toBe(95)
+      expect(moves.get('steel-wing')?.accuracy).toBe(100)
+      expect(moves.get('metal-sound')?.accuracy).toBe(100)
+      expect(moves.get('frost-breath')?.accuracy).toBe(100)
+      expect(getEffectiveLearnsetMoveIds(pokemon.get('emboar'), (id) => pokemon.get(id))).toContain('slack-off')
+      expect(getEffectiveLearnsetMoveIds(pokemon.get('umbreon'), (id) => pokemon.get(id))).toContain('wonder-room')
       const archaludon = getEffectiveLearnsetMoveIds(pokemon.get('archaludon'), (id) => pokemon.get(id))
       expect(archaludon).not.toContain('mirror-coat')
       expect(archaludon).not.toContain('metal-burst')

@@ -8019,7 +8019,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -8187,7 +8187,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -10575,7 +10575,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -10667,7 +10667,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -10758,7 +10758,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -10850,7 +10850,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -13028,7 +13028,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -13208,7 +13208,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {
@@ -20637,7 +20637,7 @@
           "id": "flash-fire",
           "name": "Flash Fire",
           "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "This Pokémon is immune to Fire-type moves. Once this Pokémon has been hit by a Fire move, its own Fire moves will inflict 1.5× as much damage until it leaves battle. This ability has no effect while the Pokémon is frozen. The Fire damage bonus is retained even if the Pokémon is frozen and thawed or the ability is lost or disabled. Fire moves will ignore this Pokémon's Substitute. This ability takes effect even on non-damaging moves, i.e. Will-O-Wisp.",
+          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
           "isHidden": false
         },
         {

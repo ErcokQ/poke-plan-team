@@ -6,13 +6,14 @@ Este directorio contiene la fuente editable del overlay editorial para `Pokemon 
 - `availability.source.json`
 - `form-overrides.source.json`
 - `regulation-m-c.source.json`
+- `regulation-m-d.source.json`
 - `meta-usage.source.json`
 
 ## Regla
 - editar aqui
 - no editar directamente `public/dex-snapshots/champions/*`
 - no editar directamente `public/meta-snapshots/champions/*`
-- para aplicar disponibilidad, formas, habilidades, learnsets, objetos y balance de M-C ejecuta `npm run champions:regulation:sync`
+- para aplicar disponibilidad, formas, habilidades, learnsets, objetos y balance acumulado hasta M-D ejecuta `npm run champions:regulation:sync`
 - para refrescar meta usage ejecuta `npm run champions:meta:sync`
 
 ## Motivo

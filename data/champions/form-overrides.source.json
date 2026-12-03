@@ -63,9 +63,24 @@
       "shortEffectEn": "Burns the attacker when the user takes damage from a move.",
       "effectEs": "Cuando el usuario recibe dano de un movimiento, quema al atacante.",
       "effectEn": "When the user takes damage from a move, it burns the attacker."
+    },
+    {
+      "id": "special-order",
+      "nameEs": "Menú Especial",
+      "nameEn": "Special Order",
+      "shortEffectEs": "Sube un nivel el Ataque Especial al entrar en combate.",
+      "shortEffectEn": "Raises Special Attack by one stage on entry.",
+      "effectEs": "Al entrar en combate, el Ataque Especial del usuario sube un nivel.",
+      "effectEn": "When this Pokémon enters battle, its Special Attack rises by one stage."
     }
   ],
   "entries": [
+    {"formId":"latias-mega","abilityIds":["levitate"]},
+    {"formId":"latios-mega","abilityIds":["levitate"]},
+    {"formId":"heatran-mega","abilityIds":["water-compaction"]},
+    {"formId":"tatsugiri-curly-mega","abilityIds":["special-order"]},
+    {"formId":"tatsugiri-droopy-mega","abilityIds":["special-order"]},
+    {"formId":"tatsugiri-stretchy-mega","abilityIds":["special-order"]},
     {"formId":"absol-mega-z","abilityIds":["sharpness"]},
     {"formId":"salamence-mega","abilityIds":["aerilate"]},
     {"formId":"garchomp-mega-z","abilityIds":["levitate"]},

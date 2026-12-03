@@ -2758,7 +2758,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -2836,7 +2836,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -2914,7 +2914,7 @@
           "id": "flash-fire",
           "name": "Absorbe Fuego",
           "shortEffect": "Da inmunidad al tipo Fuego y potencia sus movimientos de ese tipo tras activarse.",
-          "effect": "Si recibe un movimiento de tipo Fuego, no sufre dano. Despues, sus movimientos de tipo Fuego infligen 1.5 veces su dano habitual hasta que abandona el combate.",
+          "effect": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
           "isHidden": false
         },
         {
@@ -3580,7 +3580,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Ground"
@@ -5885,7 +5886,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Flying"
@@ -6179,7 +6181,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6245,7 +6248,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6337,7 +6341,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6429,7 +6434,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6489,18 +6495,11 @@
       ],
       "abilities": [
         {
-          "id": "commander",
-          "name": "Comandar",
-          "shortEffect": "Si entra junto a Dondozo aliado, se mete en su boca y lo comanda.",
-          "effect": "Si entra en combate junto a un Dondozo aliado, el usuario se introduce en su boca para tomar el control.",
+          "id": "special-order",
+          "name": "Menú Especial",
+          "shortEffect": "Sube un nivel el Ataque Especial al entrar en combate.",
+          "effect": "Al entrar en combate, el Ataque Especial del usuario sube un nivel.",
           "isHidden": false
-        },
-        {
-          "id": "storm-drain",
-          "name": "Colector",
-          "shortEffect": "Atrae movimientos de tipo Agua, da inmunidad y sube el Ataque Especial.",
-          "effect": "Los movimientos de tipo Agua dirigidos al usuario no le hacen dano. En su lugar, su Ataque Especial aumenta un nivel.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -6521,7 +6520,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6581,18 +6581,11 @@
       ],
       "abilities": [
         {
-          "id": "commander",
-          "name": "Comandar",
-          "shortEffect": "Si entra junto a Dondozo aliado, se mete en su boca y lo comanda.",
-          "effect": "Si entra en combate junto a un Dondozo aliado, el usuario se introduce en su boca para tomar el control.",
+          "id": "special-order",
+          "name": "Menú Especial",
+          "shortEffect": "Sube un nivel el Ataque Especial al entrar en combate.",
+          "effect": "Al entrar en combate, el Ataque Especial del usuario sube un nivel.",
           "isHidden": false
-        },
-        {
-          "id": "storm-drain",
-          "name": "Colector",
-          "shortEffect": "Atrae movimientos de tipo Agua, da inmunidad y sube el Ataque Especial.",
-          "effect": "Los movimientos de tipo Agua dirigidos al usuario no le hacen dano. En su lugar, su Ataque Especial aumenta un nivel.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -6613,7 +6606,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -6673,18 +6667,11 @@
       ],
       "abilities": [
         {
-          "id": "commander",
-          "name": "Comandar",
-          "shortEffect": "Si entra junto a Dondozo aliado, se mete en su boca y lo comanda.",
-          "effect": "Si entra en combate junto a un Dondozo aliado, el usuario se introduce en su boca para tomar el control.",
+          "id": "special-order",
+          "name": "Menú Especial",
+          "shortEffect": "Sube un nivel el Ataque Especial al entrar en combate.",
+          "effect": "Al entrar en combate, el Ataque Especial del usuario sube un nivel.",
           "isHidden": false
-        },
-        {
-          "id": "storm-drain",
-          "name": "Colector",
-          "shortEffect": "Atrae movimientos de tipo Agua, da inmunidad y sube el Ataque Especial.",
-          "effect": "Los movimientos de tipo Agua dirigidos al usuario no le hacen dano. En su lugar, su Ataque Especial aumenta un nivel.",
-          "isHidden": true
         }
       ],
       "stats": {
@@ -6705,7 +6692,8 @@
       "generation": "Generation Ix",
       "generationId": 9,
       "gameAvailability": [
-        "scarlet-violet"
+        "scarlet-violet",
+        "pokemon-champions"
       ],
       "eggGroups": [
         "Water2"
@@ -10563,8 +10551,8 @@
         {
           "id": "stalwart",
           "name": "Acérrimo",
-          "shortEffect": "Ignora efectos que redirigen movimientos o atraen objetivos.",
-          "effect": "Los movimientos del usuario ignoran habilidades o efectos que atraen o redirigen ataques.",
+          "shortEffect": "Ignora la redirección y los sustitutos de los objetivos.",
+          "effect": "Los movimientos del usuario ignoran los efectos que atraen o redirigen ataques y atraviesan los sustitutos de los objetivos.",
           "isHidden": true
         }
       ],

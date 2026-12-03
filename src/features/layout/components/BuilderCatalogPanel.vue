@@ -337,7 +337,7 @@ const metaStatusText = computed(() => {
   if (!isBuilderRoute.value) return ''
   if (isMetaFallback.value) return t('builder.catalogMetaFallback')
   if (isMetaLoading.value) return t('builder.catalogMetaLoading')
-  return t('builder.catalogMetaReady')
+  return t(mode.value === 'vgc' ? 'builder.catalogMetaHistorical' : 'builder.catalogMetaReady')
 })
 
 const moveEntries = computed<PanelMoveEntry[]>(() => {
