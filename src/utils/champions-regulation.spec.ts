@@ -82,6 +82,21 @@ describe('Champions regulation M-D snapshots', () => {
       expect(moves.get('slash')?.tags).toContain('slicing')
       expect(moves.get('aura-sphere')?.tags).not.toContain('contact')
     })
+    it(`${locale}: includes the balance movepool additions on Mega forms`, () => {
+      const updatedForms = {
+        'absol-mega-z': 'psych-up',
+        'starmie-mega': 'psych-up',
+        'emboar-mega': 'slack-off',
+        'beedrill-mega': 'roost',
+      }
+      for (const [id, move] of Object.entries(updatedForms)) {
+        expect(pokemon.get(id)?.championsLearnsetMoves).toContain(move)
+      }
+      const flashFire = catalog.abilities.find((ability) => ability.id === 'flash-fire')
+      const stalwart = catalog.abilities.find((ability) => ability.id === 'stalwart')
+      expect(flashFire?.shortEffect).toMatch(/mega/i)
+      expect(stalwart?.shortEffect).toMatch(locale === 'es' ? /sustituto/i : /substitute/i)
+    })
     it(`${locale}: serves identical JSON and compressed catalogs`, () => {
       expect(gunzipSync(readFileSync(path.join(root, `${locale}/catalog.json.gz`))).toString()).toBe(readFileSync(path.join(root, `${locale}/catalog.json`), 'utf8'))
     })

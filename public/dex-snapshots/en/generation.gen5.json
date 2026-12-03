@@ -10594,8 +10594,8 @@
         {
           "id": "flash-fire",
           "name": "Flash Fire",
-          "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
+          "shortEffect": "Absorbs Fire moves and grants Fire Boost (×1.5), which persists through Mega Evolution.",
+          "effect": "Absorbing a Fire-type move grants Fire Boost, which increases the strength of the user's Fire-type attacks by 50%. The status persists through Mega Evolution and ends when the Pokémon leaves the field.",
           "isHidden": false
         },
         {
@@ -10686,8 +10686,8 @@
         {
           "id": "flash-fire",
           "name": "Flash Fire",
-          "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
+          "shortEffect": "Absorbs Fire moves and grants Fire Boost (×1.5), which persists through Mega Evolution.",
+          "effect": "Absorbing a Fire-type move grants Fire Boost, which increases the strength of the user's Fire-type attacks by 50%. The status persists through Mega Evolution and ends when the Pokémon leaves the field.",
           "isHidden": false
         },
         {
@@ -10778,8 +10778,8 @@
         {
           "id": "flash-fire",
           "name": "Flash Fire",
-          "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
+          "shortEffect": "Absorbs Fire moves and grants Fire Boost (×1.5), which persists through Mega Evolution.",
+          "effect": "Absorbing a Fire-type move grants Fire Boost, which increases the strength of the user's Fire-type attacks by 50%. The status persists through Mega Evolution and ends when the Pokémon leaves the field.",
           "isHidden": false
         },
         {
@@ -12871,8 +12871,8 @@
         {
           "id": "flash-fire",
           "name": "Flash Fire",
-          "shortEffect": "Protects against Fire moves. Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle.",
-          "effect": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle.",
+          "shortEffect": "Absorbs Fire moves and grants Fire Boost (×1.5), which persists through Mega Evolution.",
+          "effect": "Absorbing a Fire-type move grants Fire Boost, which increases the strength of the user's Fire-type attacks by 50%. The status persists through Mega Evolution and ends when the Pokémon leaves the field.",
           "isHidden": false
         },
         {

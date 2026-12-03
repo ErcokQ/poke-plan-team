@@ -20,6 +20,7 @@ export type DamageMoveOrderHint = 'auto' | 'before-target' | 'after-target'
 export type DamageSlotNumber = TeamMember['slot']
 
 export interface DamageCombatContext {
+  fireBoost?: boolean
   wasHitThisTurn: boolean
   tookDamageThisTurn: boolean
   statsLoweredThisTurn: boolean

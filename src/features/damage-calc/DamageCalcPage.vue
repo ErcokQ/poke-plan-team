@@ -306,6 +306,7 @@ type TeamStatKey = (typeof statKeys)[number]
 const stageKeys = ['atk', 'def', 'spa', 'spd', 'spe'] as const
 type StageKey = (typeof stageKeys)[number]
 type CombatBooleanKey =
+  | 'fireBoost'
   | 'wasHitThisTurn'
   | 'tookDamageThisTurn'
   | 'statsLoweredThisTurn'
@@ -1232,6 +1233,13 @@ function abilityOptionsForPokemon(pokemonId: string): SearchOption[] {
     value: abilityId,
     label: dexStore.getAbilityMeta(abilityId).name,
   }))
+}
+
+function canSetFireBoost(slotSet: DamageSlotSet) {
+  if (slotSet.abilityId === 'flash-fire' || slotSet.combatContext.fireBoost) return true
+  const baseId = slotSet.pokemonId.replace(/-mega(?:-[xyz])?$/, '')
+  return baseId !== slotSet.pokemonId &&
+    dexStore.getPokemon(mode.value, baseId)?.abilities.includes('flash-fire')
 }
 
 function applyLevelPreset(level: number) {
@@ -3421,6 +3429,18 @@ watch(selectedTemplateB, (templateId) => {
 
               <div class="grid gap-2 md:grid-cols-2 xl:grid-cols-4">
                 <label
+                  v-if="canSetFireBoost(slotSet)"
+                  class="inline-flex items-center gap-2 rounded border border-gray-700 bg-off-black/50 px-2 py-1.5 text-[11px] text-gray-200"
+                >
+                  <input
+                    class="accent-sky-400"
+                    type="checkbox"
+                    :checked="slotSet.combatContext.fireBoost"
+                    @change="updateCombatFlag('A', slotSet.slot, 'fireBoost', ($event.target as HTMLInputElement).checked)"
+                  />
+                  {{ t('damageCalc.combat.fireBoost') }}
+                </label>
+                <label
                   class="inline-flex items-center gap-2 rounded border border-gray-700 bg-off-black/50 px-2 py-1.5 text-[11px] text-gray-200"
                 >
                   <input
@@ -4113,6 +4133,18 @@ watch(selectedTemplateB, (templateId) => {
               </p>
 
               <div class="grid gap-2 md:grid-cols-2 xl:grid-cols-4">
+                <label
+                  v-if="canSetFireBoost(slotSet)"
+                  class="inline-flex items-center gap-2 rounded border border-gray-700 bg-off-black/50 px-2 py-1.5 text-[11px] text-gray-200"
+                >
+                  <input
+                    class="accent-sky-400"
+                    type="checkbox"
+                    :checked="slotSet.combatContext.fireBoost"
+                    @change="updateCombatFlag('B', slotSet.slot, 'fireBoost', ($event.target as HTMLInputElement).checked)"
+                  />
+                  {{ t('damageCalc.combat.fireBoost') }}
+                </label>
                 <label
                   class="inline-flex items-center gap-2 rounded border border-gray-700 bg-off-black/50 px-2 py-1.5 text-[11px] text-gray-200"
                 >

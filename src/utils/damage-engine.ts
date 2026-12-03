@@ -903,6 +903,8 @@ function computeMoveDamage(
     ? 'flying'
     : effectiveMoveType(move, scenario.field.weather, scenario.field.terrain)
   const ignoresAbility = ['mold-breaker', 'teravolt', 'turboblaze'].includes(attacker.abilityId)
+  const flashFireImmune =
+    resolvedMoveType === 'fire' && abilityIs(defender.abilityId, 'flash-fire') && !ignoresAbility
   const levitateImmune = resolvedMoveType === 'ground' && abilityIs(defender.abilityId, 'levitate') &&
     !ignoresAbility && !scenario.field.globalFlags.gravity && move.id !== 'thousand-arrows' &&
     (scenario.field.globalFlags.magicRoom || defender.itemId !== 'iron-ball')
@@ -910,7 +912,9 @@ function computeMoveDamage(
     isGrounded(attackerDex, attacker, scenario) ? 1 : (move.priority ?? 0)
   const psychicTerrainBlocks = scenario.field.terrain === 'psychic' && priority > 0 &&
     isGrounded(defenderDex, defender, scenario)
-  const typeMult = levitateImmune || psychicTerrainBlocks ? 0 : moveTypeEffectiveness(resolvedMoveType, defenderTypes)
+  const typeMult = levitateImmune || flashFireImmune || psychicTerrainBlocks
+    ? 0
+    : moveTypeEffectiveness(resolvedMoveType, defenderTypes)
   if (typeMult === 0) {
     return {
       min: 0,
@@ -945,6 +949,10 @@ function computeMoveDamage(
   atkValue = Math.floor(
     atkValue * abilityAttackStatMultiplier(attacker.abilityId, statProfile, attacker.status),
   )
+  // Fire Boost stays active even after Mega Evolution replaces Flash Fire.
+  if (resolvedMoveType === 'fire' && combatContextFor(attacker).fireBoost) {
+    atkValue = Math.floor(atkValue * 1.5)
+  }
   atkValue = Math.floor(
     atkValue *
       (magicRoomActive ? 1 : applyAttackItemMultiplier(attacker.itemId, move, statProfile)),

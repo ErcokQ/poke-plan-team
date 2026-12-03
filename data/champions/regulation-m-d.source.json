@@ -3950,10 +3950,24 @@
       "yawn"
     ]
   },
+  "learnsetAliases": {
+    "alakazam-mega": "alakazam",
+    "starmie-mega": "starmie",
+    "mawile-mega": "mawile",
+    "altaria-mega": "altaria",
+    "absol-mega": "absol",
+    "absol-mega-z": "absol",
+    "audino-mega": "audino",
+    "drampa-mega": "drampa",
+    "emboar-mega": "emboar",
+    "beedrill-mega": "beedrill"
+  },
   "abilityOverrides": {
     "flash-fire": {
-      "effectEs": "Si recibe un movimiento de tipo Fuego, no sufre daño y obtiene la potenciación de sus movimientos de Fuego. Esta potenciación persiste aunque megaevolucione, hasta que abandona el combate.",
-      "effectEn": "When hit by a Fire-type move, this Pokémon takes no damage and gains a boost to its Fire-type moves. The boost persists through Mega Evolution until it leaves battle."
+      "shortEffectEs": "Absorbe los movimientos de Fuego y activa Fuego avivado (×1,5). El efecto se conserva al megaevolucionar.",
+      "shortEffectEn": "Absorbs Fire moves and grants Fire Boost (×1.5), which persists through Mega Evolution.",
+      "effectEs": "Al absorber un movimiento de tipo Fuego, obtiene Fuego avivado, que multiplica por 1,5 la fuerza de sus ataques de Fuego. El estado persiste al megaevolucionar y termina al salir del campo.",
+      "effectEn": "Absorbing a Fire-type move grants Fire Boost, which increases the strength of the user's Fire-type attacks by 50%. The status persists through Mega Evolution and ends when the Pokémon leaves the field."
     },
     "stalwart": {
       "shortEffectEs": "Ignora la redirección y los sustitutos de los objetivos.",

@@ -11,12 +11,19 @@ const readJson = async (file) => JSON.parse(await readFile(path.join(repo, file)
 export async function syncChampionsRegulation() {
   const previous = await readJson('data/champions/regulation-m-c.source.json')
   const current = await readJson('data/champions/regulation-m-d.source.json')
+  const inheritedLearnsets = Object.fromEntries(
+    Object.entries(current.learnsetAliases).map(([formId, baseId]) => {
+      const learnset = current.learnsets[baseId]
+      if (!learnset) throw new Error(`Missing Champions learnset for ${baseId}`)
+      return [formId, learnset]
+    }),
+  )
   const regulation = {
     ...current,
     newPokemonIds: [...previous.newPokemonIds, ...current.newPokemonIds],
     newMegaIds: [...previous.newMegaIds, ...current.newMegaIds],
     availableItemIds: [...previous.availableItemIds, ...current.additionalItemIds],
-    learnsets: { ...previous.learnsets, ...current.learnsets },
+    learnsets: { ...previous.learnsets, ...current.learnsets, ...inheritedLearnsets },
     moveOverrides: { ...previous.moveOverrides, ...current.moveOverrides },
     moveFlags: previous.moveFlags,
   }

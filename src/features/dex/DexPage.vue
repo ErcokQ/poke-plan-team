@@ -288,8 +288,30 @@ const resistanceRows = computed(() => {
     .sort((a, b) => a.factor - b.factor)
 })
 
+const championsVersion = 'pokemon-champions'
+const reviewedChampionsMoves = computed<DexPokemonProfile['moves'] | null>(() => {
+  const pokemon = selectedProfile.value && dexStore.getPokemon(mode.value, selectedProfile.value.id)
+  if (!pokemon?.championsLearnsetMoves) return null
+
+  return pokemon.championsLearnsetMoves.flatMap((id) => {
+    const move = dexStore.getMove(id)
+    if (!move) return []
+    return [{
+      id: move.id,
+      name: move.name,
+      category: move.category,
+      type: move.type,
+      versionGroups: [championsVersion],
+      learnMethods: [],
+      minLevel: null,
+    }]
+  })
+})
+
 const movesByCategory = computed(() => {
-  const moves = selectedProfile.value?.moves ?? []
+  const moves = selectedVersionFilter.value === championsVersion
+    ? reviewedChampionsMoves.value ?? []
+    : selectedProfile.value?.moves ?? []
   return {
     physical: moves.filter((move) => move.category === 'physical'),
     special: moves.filter((move) => move.category === 'special'),
@@ -324,6 +346,15 @@ const versionFilterOptions = computed(() => {
 
   const sortedGroups = [...groups].sort((a, b) => versionOrder(a) - versionOrder(b))
   const options = sortedGroups.map((group) => toVersionOption(group))
+  if (reviewedChampionsMoves.value) {
+    options.unshift({
+      id: championsVersion,
+      short: 'CH',
+      color: '#f59e0b',
+      labelEs: 'Pokémon Champions',
+      labelEn: 'Pokémon Champions',
+    })
+  }
   return [{ id: 'history', short: 'H', color: '#38bdf8', labelEs: 'Historico', labelEn: 'Historical', historical: true }, ...options]
 })
 
@@ -885,11 +916,15 @@ function filteredMoves(category: MoveCategory) {
   return filteredMovesByCategory.value[category]
 }
 
-function selectedMoveMeta(category: MoveCategory) {
-  const id = selectedMoveByCategory.value[category]
-  if (!id) return null
-  return movesByCategory.value[category].find((move) => move.id === id) ?? null
-}
+const selectedMoves = computed(() => {
+  const isChampionsPokemon = selectedProfile.value?.gameAvailability.includes(championsVersion)
+  return Object.fromEntries(MOVE_CATEGORIES.map((category) => {
+    const id = selectedMoveByCategory.value[category]
+    const move = movesByCategory.value[category].find((entry) => entry.id === id)
+    const battleData = isChampionsPokemon ? dexStore.getMove(id) : undefined
+    return [category, move ? { ...move, battleData } : null] as const
+  }))
+})
 
 function onSpriteError(event: Event) {
   const target = event.target as HTMLImageElement
@@ -1914,22 +1949,30 @@ watch(
                           </option>
                         </select>
 
-                        <div v-if="selectedMoveMeta(category)"
+                        <div v-if="selectedMoves[category]"
                           class="mt-2 rounded-md border border-gray-700 bg-off-black/60 px-2 py-1.5 text-xs text-gray-200">
                           <div class="mb-1 flex items-center gap-1.5">
-                            <img :src="TYPE_META[selectedMoveMeta(category)!.type].icon"
-                              :alt="typeLabel(selectedMoveMeta(category)!.type)" class="h-3.5 w-3.5" />
-                            <span>{{ selectedMoveMeta(category)!.name }}</span>
+                            <img :src="TYPE_META[selectedMoves[category]!.type].icon"
+                              :alt="typeLabel(selectedMoves[category]!.type)" class="h-3.5 w-3.5" />
+                            <span>{{ selectedMoves[category]!.name }}</span>
                           </div>
-                          <p class="text-[11px] text-gray-400">{{ typeLabel(selectedMoveMeta(category)!.type) }}</p>
-                          <p class="mt-1 text-[11px] text-gray-400">
+                          <p class="text-[11px] text-gray-400">{{ typeLabel(selectedMoves[category]!.type) }}</p>
+                          <div v-if="selectedMoves[category]!.battleData"
+                            class="mt-1 text-[11px] text-gray-300">
+                            <p v-if="selectedMoves[category]!.battleData!.accuracy != null">
+                              Pokémon Champions · {{ t('builder.moveAccuracy') }}
+                              {{ selectedMoves[category]!.battleData!.accuracy }}%
+                            </p>
+                            <p>{{ selectedMoves[category]!.battleData!.description }}</p>
+                          </div>
+                          <p v-if="selectedVersionFilter !== championsVersion" class="mt-1 text-[11px] text-gray-400">
                             {{ t('dex.learnMethods') }}:
-                            {{ selectedMoveMeta(category)!.learnMethods.map(learnMethodLabel).join(', ') ||
+                            {{ selectedMoves[category]!.learnMethods.map(learnMethodLabel).join(', ') ||
                               t('common.none') }}
                           </p>
-                          <p class="text-[11px] text-gray-400">
+                          <p v-if="selectedVersionFilter !== championsVersion" class="text-[11px] text-gray-400">
                             {{ t('dex.minLevel') }}:
-                            {{ selectedMoveMeta(category)!.minLevel ?? '-' }}
+                            {{ selectedMoves[category]!.minLevel ?? '-' }}
                           </p>
                         </div>
                         <p v-else class="mt-2 text-[11px] text-gray-500">{{ t('common.none') }}</p>

@@ -412,6 +412,28 @@ describe('damage-engine', () => {
     expect(sunny.max).toBeGreaterThan(base.max)
   })
 
+  it('retains Fire Boost after a Mega Evolution changes the ability', () => {
+    const scenario = makeScenario('flame-strike')
+    const attacker = scenario.sideA.slots[0]
+    attacker.moves[1] = 'facade'
+    attacker.abilityId = 'water-compaction'
+    const before = computePairDamage(scenario, resolver, 'A', 1, 1).resultsByMove
+
+    attacker.combatContext.fireBoost = true
+    const after = computePairDamage(scenario, resolver, 'A', 1, 1).resultsByMove
+    expect(after[0].max).toBeGreaterThan(before[0].max)
+    expect(after[1]).toEqual(before[1])
+  })
+
+  it('blocks Fire damage with Flash Fire unless the attacker ignores abilities', () => {
+    const scenario = makeScenario('flame-strike')
+    scenario.sideB.slots[0].abilityId = 'flash-fire'
+    expect(computePairDamage(scenario, resolver, 'A', 1, 1).best?.max).toBe(0)
+
+    scenario.sideA.slots[0].abilityId = 'mold-breaker'
+    expect(computePairDamage(scenario, resolver, 'A', 1, 1).best?.max).toBeGreaterThan(0)
+  })
+
   it('applies type-boosting held items like Soft Sand and Metal Coat', () => {
     const baseGroundScenario = makeScenario('stomping-tantrum')
     const boostedGroundScenario = makeScenario('stomping-tantrum')

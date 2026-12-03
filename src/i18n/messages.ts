@@ -183,7 +183,7 @@ export const messages = {
       moveEffect: 'Efecto del movimiento',
       noMoveDescription: 'Sin descripcion disponible para este movimiento.',
       movePower: 'Potencia',
-      moveAccuracy: 'Precision',
+      moveAccuracy: 'Precisión',
       movePp: 'PP',
       movePriority: 'Prioridad',
       moveCategoryPhysical: 'Fisico',
@@ -696,6 +696,7 @@ export const messages = {
       combat: {
         title: 'Contexto de combate',
         help: 'Modela condiciones puntuales del turno o del combate para movimientos con potencia variable o dependiente del orden.',
+        fireBoost: 'Fuego avivado activo',
         wasHitThisTurn: 'Fue golpeado este turno',
         tookDamageThisTurn: 'Ya recibio daño este turno',
         statsLoweredThisTurn: 'Le bajaron stats este turno',
@@ -1778,6 +1779,7 @@ export const messages = {
       combat: {
         title: 'Combat context',
         help: 'Model turn-specific or battle-specific states for moves whose power depends on order, damage taken or special counters.',
+        fireBoost: 'Fire Boost active',
         wasHitThisTurn: 'Was hit this turn',
         tookDamageThisTurn: 'Already took damage this turn',
         statsLoweredThisTurn: 'Stats were lowered this turn',

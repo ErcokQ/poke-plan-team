@@ -254,6 +254,7 @@ function normalizeSlotSet(input: DamageSlotSet): DamageSlotSet {
     status: input.status ?? 'healthy',
     isTeraActive: Boolean(input.isTeraActive && input.teraType),
     combatContext: {
+      fireBoost: Boolean(combatContext.fireBoost),
       wasHitThisTurn: Boolean(combatContext.wasHitThisTurn),
       tookDamageThisTurn: Boolean(combatContext.tookDamageThisTurn),
       statsLoweredThisTurn: Boolean(combatContext.statsLoweredThisTurn),
